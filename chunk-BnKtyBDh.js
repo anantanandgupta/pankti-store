@@ -1,0 +1,1 @@
+import{G as p,V as ne,_ as Rr,g as R}from"./main-A4J37UO2.js";function w(t){t||(t=p(ne));let i=new R(e=>{if(t.destroyed){e.next();return}return t.onDestroy(e.next.bind(e))});return e=>e.pipe(Rr(i))}export{w as t};

@@ -3,9 +3,11 @@
   "categories": [
     {
       "id": "b6b60e8f-d989-4734-bba8-0d0e71056db7",
-      "slug": "project-sheets",
-      "previousSlugs": [],
-      "name": "Project Sheets",
+      "slug": "project-sheets-ruled",
+      "previousSlugs": [
+        "project-sheets"
+      ],
+      "name": "Project Sheets - Ruled",
       "specs": [
         {
           "key": "paperColor",
