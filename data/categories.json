@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "b6b60e8f-d989-4734-bba8-0d0e71056db7",
+      "slug": "project-sheets",
+      "previousSlugs": [],
+      "name": "Project Sheets",
+      "specs": [
+        {
+          "key": "paperColor",
+          "label": "Paper Color",
+          "type": "list",
+          "options": [
+            "Ivory",
+            "White"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "White"
+        },
+        {
+          "key": "paperSize",
+          "label": "Paper Size",
+          "type": "list",
+          "options": [
+            "A3 (297mm x 420mm)",
+            "A4 (210mm x 297mm)",
+            "A5 (148mm x 210mm)"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "A4 (210mm x 297mm)"
+        },
+        {
+          "key": "paperWeight",
+          "label": "Paper Weight",
+          "type": "list",
+          "options": [
+            "80 gsm",
+            "100 gsm",
+            "120 gsm"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "80 gsm"
+        },
+        {
+          "key": "spacing",
+          "label": "Spacing",
+          "type": "list",
+          "options": [
+            "Mini (4mm)",
+            "Compact (5mm)",
+            "Compact (7mm)",
+            "Comfortable (8mm)",
+            "Cozy (10mm)"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "Comfortable (8mm)"
+        },
+        {
+          "key": "print",
+          "label": "Print",
+          "type": "list",
+          "options": [
+            "Single Side",
+            "Double Side"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "Single Side"
+        },
+        {
+          "key": "pattern",
+          "label": "Pattern",
+          "type": "list",
+          "options": [
+            "Solid",
+            "Dotted"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "Solid"
+        },
+        {
+          "key": "printColor",
+          "label": "Print Color",
+          "type": "list",
+          "options": [
+            "Grey",
+            "Colored"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "Grey"
+        },
+        {
+          "key": "packSize",
+          "label": "Pack Size",
+          "type": "list",
+          "options": [
+            "24 Sheets",
+            "48 Sheets",
+            "96 Sheets",
+            "144 Sheets"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "48 Sheets"
+        },
+        {
+          "key": "shippingSetSize",
+          "label": "Shipping Set Size",
+          "type": "list",
+          "options": [
+            "1 Pack",
+            "2 Pack",
+            "3 Pack"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "defaultValue": "1 Pack"
+        },
+        {
+          "key": "productCodeSKU",
+          "label": "Product Code (SKU)",
+          "type": "text",
+          "required": true,
+          "locked": false,
+          "unique": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2722 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "9c0e3692-6596-4c56-9ef7-b6f656bd3ac3",
+      "slug": "ruled-solid-grey-a4-sheets-single-sided-essential",
+      "name": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential (80gsm)",
+      "currency": "INR",
+      "categoryId": "b6b60e8f-d989-4734-bba8-0d0e71056db7",
+      "previousSlugs": [],
+      "specs": [
+        {
+          "key": "paperWeight",
+          "label": "Paper Weight",
+          "type": "list",
+          "options": [
+            "80 gsm",
+            "100 gsm",
+            "120 gsm"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "80 gsm"
+        },
+        {
+          "key": "spacing",
+          "label": "Spacing",
+          "type": "list",
+          "options": [
+            "Mini (4mm)",
+            "Compact (5mm)",
+            "Compact (7mm)",
+            "Comfortable (8mm)",
+            "Cozy (10mm)"
+          ],
+          "required": true,
+          "locked": false,
+          "unique": false,
+          "value": ""
+        },
+        {
+          "key": "paperColor",
+          "label": "Paper Color",
+          "type": "list",
+          "options": [
+            "Ivory",
+            "White"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "White"
+        },
+        {
+          "key": "printColor",
+          "label": "Print Color",
+          "type": "list",
+          "options": [
+            "Grey",
+            "Colored"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Grey"
+        },
+        {
+          "key": "paperSize",
+          "label": "Paper Size",
+          "type": "list",
+          "options": [
+            "A3 (297mm x 420mm)",
+            "A4 (210mm x 297mm)",
+            "A5 (148mm x 210mm)"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "A4 (210mm x 297mm)"
+        },
+        {
+          "key": "packSize",
+          "label": "Pack Size",
+          "type": "list",
+          "options": [
+            "24 Sheets",
+            "48 Sheets",
+            "96 Sheets",
+            "144 Sheets"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "48 Sheets"
+        },
+        {
+          "key": "shippingSetSize",
+          "label": "Shipping Set Size",
+          "type": "list",
+          "options": [
+            "1 Pack",
+            "2 Pack",
+            "3 Pack"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "1 Pack"
+        },
+        {
+          "key": "print",
+          "label": "Print",
+          "type": "list",
+          "options": [
+            "Single Side",
+            "Double Side"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Single Side"
+        },
+        {
+          "key": "pattern",
+          "label": "Pattern",
+          "type": "list",
+          "options": [
+            "Solid",
+            "Dotted"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Dotted"
+        },
+        {
+          "key": "productCodeSKU",
+          "label": "Product Code (SKU)",
+          "type": "text",
+          "required": true,
+          "locked": false,
+          "unique": true,
+          "value": ""
+        }
+      ],
+      "specOrder": [
+        "paperColor",
+        "paperSize",
+        "paperWeight",
+        "spacing",
+        "print",
+        "pattern",
+        "printColor",
+        "packSize",
+        "shippingSetSize",
+        "productCodeSKU"
+      ],
+      "variants": [
+        {
+          "id": "964bbf9d-6dd7-4cd8-899a-8a2efc786a93",
+          "slug": "pack-of-48-compact",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Compact",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 7 mm high, giving a effortless writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Compact (7mm)"
+            },
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4080-07RDSSG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02b-bundle-white-one-1797480280651-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02b-bundle-white-one-1797480280651-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02b-bundle-white-one-1797480280651-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02b-bundle-white-one-1797480280651-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02b-bundle-white-one-1797480280651-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/01-one-sheet-white-1797480280156-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/01-one-sheet-white-1797480280156-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/01-one-sheet-white-1797480280156-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/01-one-sheet-white-1797480280156-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/01-one-sheet-white-1797480280156-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02a-bundle-experience-1797480280345-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02a-bundle-experience-1797480280345-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02a-bundle-experience-1797480280345-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02a-bundle-experience-1797480280345-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/02a-bundle-experience-1797480280345-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/03-experience-1797480281200-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/03-experience-1797480281200-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/03-experience-1797480281200-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/03-experience-1797480281200-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/03-experience-1797480281200-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/04-dimensions-1797480281542-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/04-dimensions-1797480281542-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/04-dimensions-1797480281542-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/04-dimensions-1797480281542-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/04-dimensions-1797480281542-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/05-features-1797480281897-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/05-features-1797480281897-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/05-features-1797480281897-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/05-features-1797480281897-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/964bbf9d-6dd7-4cd8-899a-8a2efc786a93/05-features-1797480281897-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6cc4ae55-2257-48c3-9056-9bdd70bab53a",
+          "slug": "pack-of-48-comfortable",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Comfortable",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4080-08RDSSG-0401"
+            },
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Comfortable (8mm)"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02b-bundle-white-one-1797463566639-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02b-bundle-white-one-1797463566639-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02b-bundle-white-one-1797463566639-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02b-bundle-white-one-1797463566639-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02b-bundle-white-one-1797463566639-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/01-one-sheet-white-1797463566147-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/01-one-sheet-white-1797463566147-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/01-one-sheet-white-1797463566147-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/01-one-sheet-white-1797463566147-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/01-one-sheet-white-1797463566147-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02a-bundle-experience-1797463566336-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02a-bundle-experience-1797463566336-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02a-bundle-experience-1797463566336-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02a-bundle-experience-1797463566336-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/02a-bundle-experience-1797463566336-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/03-experience-1797463566813-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 4",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/03-experience-1797463566813-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/03-experience-1797463566813-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/03-experience-1797463566813-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/03-experience-1797463566813-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/04-dimensions-1797463567140-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 5",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/04-dimensions-1797463567140-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/04-dimensions-1797463567140-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/04-dimensions-1797463567140-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/04-dimensions-1797463567140-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/05-features-1797463567494-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/05-features-1797463567494-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/05-features-1797463567494-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/05-features-1797463567494-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/6cc4ae55-2257-48c3-9056-9bdd70bab53a/05-features-1797463567494-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8329d15d-6c1d-49e2-b9f5-8ed0520b3886",
+          "slug": "pack-of-48-cozy",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Cozy",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4080-10RDSSG-0401"
+            },
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Cozy (10mm)"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02b-bundle-white-one-1797463661423-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02b-bundle-white-one-1797463661423-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02b-bundle-white-one-1797463661423-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02b-bundle-white-one-1797463661423-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02b-bundle-white-one-1797463661423-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/01-one-sheet-white-1797463660945-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/01-one-sheet-white-1797463660945-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/01-one-sheet-white-1797463660945-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/01-one-sheet-white-1797463660945-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/01-one-sheet-white-1797463660945-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02a-bundle-experience-1797463661129-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02a-bundle-experience-1797463661129-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02a-bundle-experience-1797463661129-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02a-bundle-experience-1797463661129-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/02a-bundle-experience-1797463661129-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/03-experience-1797463661961-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/03-experience-1797463661961-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/03-experience-1797463661961-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/03-experience-1797463661961-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/03-experience-1797463661961-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/04-dimensions-1797463662289-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/04-dimensions-1797463662289-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/04-dimensions-1797463662289-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/04-dimensions-1797463662289-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/04-dimensions-1797463662289-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/05-features-1797463662635-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/05-features-1797463662635-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/05-features-1797463662635-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/05-features-1797463662635-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/9c0e3692-6596-4c56-9ef7-b6f656bd3ac3/8329d15d-6c1d-49e2-b9f5-8ed0520b3886/05-features-1797463662635-2000w.webp"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eada391e-ebb8-4be6-bce7-fd877de1adbc",
+      "slug": "ruled-solid-grey-a4-sheets-single-sided-select",
+      "name": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Select (100gsm)",
+      "currency": "INR",
+      "categoryId": "b6b60e8f-d989-4734-bba8-0d0e71056db7",
+      "previousSlugs": [],
+      "specs": [
+        {
+          "key": "paperWeight",
+          "label": "Paper Weight",
+          "type": "list",
+          "options": [
+            "80 gsm",
+            "100 gsm",
+            "120 gsm"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "100 gsm"
+        },
+        {
+          "key": "spacing",
+          "label": "Spacing",
+          "type": "list",
+          "options": [
+            "Mini (4mm)",
+            "Compact (5mm)",
+            "Compact (7mm)",
+            "Comfortable (8mm)",
+            "Cozy (10mm)"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "Comfortable (8mm)"
+        },
+        {
+          "key": "paperColor",
+          "label": "Paper Color",
+          "type": "list",
+          "options": [
+            "Ivory",
+            "White"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "White"
+        },
+        {
+          "key": "printColor",
+          "label": "Print Color",
+          "type": "list",
+          "options": [
+            "Grey",
+            "Colored"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Grey"
+        },
+        {
+          "key": "paperSize",
+          "label": "Paper Size",
+          "type": "list",
+          "options": [
+            "A3 (297mm x 420mm)",
+            "A4 (210mm x 297mm)",
+            "A5 (148mm x 210mm)"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "A4 (210mm x 297mm)"
+        },
+        {
+          "key": "packSize",
+          "label": "Pack Size",
+          "type": "list",
+          "options": [
+            "24 Sheets",
+            "48 Sheets",
+            "96 Sheets",
+            "144 Sheets"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "48 Sheets"
+        },
+        {
+          "key": "shippingSetSize",
+          "label": "Shipping Set Size",
+          "type": "list",
+          "options": [
+            "1 Pack",
+            "2 Pack",
+            "3 Pack"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "1 Pack"
+        },
+        {
+          "key": "print",
+          "label": "Print",
+          "type": "list",
+          "options": [
+            "Single Side",
+            "Double Side"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Single Side"
+        },
+        {
+          "key": "pattern",
+          "label": "Pattern",
+          "type": "list",
+          "options": [
+            "Solid",
+            "Dotted"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Solid"
+        },
+        {
+          "key": "productCodeSKU",
+          "label": "Product Code (SKU)",
+          "type": "text",
+          "required": true,
+          "locked": false,
+          "unique": true,
+          "value": ""
+        }
+      ],
+      "specOrder": [
+        "paperColor",
+        "paperSize",
+        "paperWeight",
+        "spacing",
+        "print",
+        "pattern",
+        "printColor",
+        "packSize",
+        "shippingSetSize",
+        "productCodeSKU"
+      ],
+      "variants": [
+        {
+          "id": "a35137b9-bb17-4ac1-833c-b1c808a62543",
+          "slug": "pack-of-48-compact",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Compact",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 7 mm high, giving a effortless writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Compact (7mm)"
+            },
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4100-07RDSSG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02b-bundle-white-one-1797463530579-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02b-bundle-white-one-1797463530579-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02b-bundle-white-one-1797463530579-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02b-bundle-white-one-1797463530579-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02b-bundle-white-one-1797463530579-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/01-one-sheet-white-1797463530092-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/01-one-sheet-white-1797463530092-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/01-one-sheet-white-1797463530092-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/01-one-sheet-white-1797463530092-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/01-one-sheet-white-1797463530092-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02a-bundle-experience-1797463530283-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02a-bundle-experience-1797463530283-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02a-bundle-experience-1797463530283-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02a-bundle-experience-1797463530283-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/02a-bundle-experience-1797463530283-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/03-experience-1797463531116-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/03-experience-1797463531116-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/03-experience-1797463531116-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/03-experience-1797463531116-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/03-experience-1797463531116-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/04-dimensions-1797463531448-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/04-dimensions-1797463531448-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/04-dimensions-1797463531448-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/04-dimensions-1797463531448-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/04-dimensions-1797463531448-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/05-features-1797463531800-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/05-features-1797463531800-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/05-features-1797463531800-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/05-features-1797463531800-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/a35137b9-bb17-4ac1-833c-b1c808a62543/05-features-1797463531800-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4c7c772c-271a-4c3c-95f2-4203f2c25226",
+          "slug": "pack-of-48-comfortable",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Comfortable",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4100-08RDSSG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02b-bundle-white-one-1797463566639-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02b-bundle-white-one-1797463566639-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02b-bundle-white-one-1797463566639-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02b-bundle-white-one-1797463566639-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02b-bundle-white-one-1797463566639-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/01-one-sheet-white-1797463566147-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/01-one-sheet-white-1797463566147-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/01-one-sheet-white-1797463566147-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/01-one-sheet-white-1797463566147-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/01-one-sheet-white-1797463566147-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02a-bundle-experience-1797463566336-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02a-bundle-experience-1797463566336-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02a-bundle-experience-1797463566336-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02a-bundle-experience-1797463566336-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/02a-bundle-experience-1797463566336-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/03-experience-1797463566813-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 4",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/03-experience-1797463566813-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/03-experience-1797463566813-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/03-experience-1797463566813-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/03-experience-1797463566813-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/04-dimensions-1797463567140-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 5",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/04-dimensions-1797463567140-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/04-dimensions-1797463567140-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/04-dimensions-1797463567140-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/04-dimensions-1797463567140-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/05-features-1797463567494-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/05-features-1797463567494-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/05-features-1797463567494-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/05-features-1797463567494-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/4c7c772c-271a-4c3c-95f2-4203f2c25226/05-features-1797463567494-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fdcbe75f-d3fa-407e-8f82-1e2dd493bd24",
+          "slug": "pack-of-48-cozy",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Cozy",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Cozy (10mm)"
+            },
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4100-10RDSSG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02b-bundle-white-one-1797463661423-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02b-bundle-white-one-1797463661423-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02b-bundle-white-one-1797463661423-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02b-bundle-white-one-1797463661423-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02b-bundle-white-one-1797463661423-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/01-one-sheet-white-1797463660945-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/01-one-sheet-white-1797463660945-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/01-one-sheet-white-1797463660945-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/01-one-sheet-white-1797463660945-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/01-one-sheet-white-1797463660945-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02a-bundle-experience-1797463661129-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02a-bundle-experience-1797463661129-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02a-bundle-experience-1797463661129-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02a-bundle-experience-1797463661129-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/02a-bundle-experience-1797463661129-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/03-experience-1797463661961-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/03-experience-1797463661961-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/03-experience-1797463661961-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/03-experience-1797463661961-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/03-experience-1797463661961-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/04-dimensions-1797463662289-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/04-dimensions-1797463662289-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/04-dimensions-1797463662289-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/04-dimensions-1797463662289-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/04-dimensions-1797463662289-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/05-features-1797463662635-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/05-features-1797463662635-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/05-features-1797463662635-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/05-features-1797463662635-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/eada391e-ebb8-4be6-bce7-fd877de1adbc/fdcbe75f-d3fa-407e-8f82-1e2dd493bd24/05-features-1797463662635-2000w.webp"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d6442ff-cb4f-4ee9-b066-fda16e9060a4",
+      "slug": "ruled-solid-grey-a4-sheets-single-sided-premium",
+      "name": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Premium (120gsm)",
+      "currency": "INR",
+      "categoryId": "b6b60e8f-d989-4734-bba8-0d0e71056db7",
+      "previousSlugs": [],
+      "specs": [
+        {
+          "key": "paperWeight",
+          "label": "Paper Weight",
+          "type": "list",
+          "options": [
+            "80 gsm",
+            "100 gsm",
+            "120 gsm"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "120 gsm"
+        },
+        {
+          "key": "spacing",
+          "label": "Spacing",
+          "type": "list",
+          "options": [
+            "Mini (4mm)",
+            "Compact (5mm)",
+            "Compact (7mm)",
+            "Comfortable (8mm)",
+            "Cozy (10mm)"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "Comfortable (8mm)"
+        },
+        {
+          "key": "paperColor",
+          "label": "Paper Color",
+          "type": "list",
+          "options": [
+            "Ivory",
+            "White"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "White"
+        },
+        {
+          "key": "printColor",
+          "label": "Print Color",
+          "type": "list",
+          "options": [
+            "Grey",
+            "Colored"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Grey"
+        },
+        {
+          "key": "paperSize",
+          "label": "Paper Size",
+          "type": "list",
+          "options": [
+            "A3 (297mm x 420mm)",
+            "A4 (210mm x 297mm)",
+            "A5 (148mm x 210mm)"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "A4 (210mm x 297mm)"
+        },
+        {
+          "key": "packSize",
+          "label": "Pack Size",
+          "type": "list",
+          "options": [
+            "24 Sheets",
+            "48 Sheets",
+            "96 Sheets",
+            "144 Sheets"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "48 Sheets"
+        },
+        {
+          "key": "shippingSetSize",
+          "label": "Shipping Set Size",
+          "type": "list",
+          "options": [
+            "1 Pack",
+            "2 Pack",
+            "3 Pack"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "1 Pack"
+        },
+        {
+          "key": "print",
+          "label": "Print",
+          "type": "list",
+          "options": [
+            "Single Side",
+            "Double Side"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Single Side"
+        },
+        {
+          "key": "pattern",
+          "label": "Pattern",
+          "type": "list",
+          "options": [
+            "Solid",
+            "Dotted"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Solid"
+        },
+        {
+          "key": "productCodeSKU",
+          "label": "Product Code (SKU)",
+          "type": "text",
+          "required": true,
+          "locked": false,
+          "unique": true,
+          "value": ""
+        }
+      ],
+      "specOrder": [
+        "paperColor",
+        "paperSize",
+        "paperWeight",
+        "spacing",
+        "print",
+        "pattern",
+        "printColor",
+        "packSize",
+        "shippingSetSize",
+        "productCodeSKU"
+      ],
+      "variants": [
+        {
+          "id": "f8a022c9-c36e-49ea-80eb-300f0dd419fc",
+          "slug": "pack-of-48-compact",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Compact",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 7 mm high, giving a effortless writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Compact (7mm)"
+            },
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4120-07RDSSG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02b-bundle-white-one-1797463530579-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02b-bundle-white-one-1797463530579-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02b-bundle-white-one-1797463530579-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02b-bundle-white-one-1797463530579-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02b-bundle-white-one-1797463530579-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/01-one-sheet-white-1797463530092-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/01-one-sheet-white-1797463530092-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/01-one-sheet-white-1797463530092-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/01-one-sheet-white-1797463530092-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/01-one-sheet-white-1797463530092-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02a-bundle-experience-1797463530283-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02a-bundle-experience-1797463530283-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02a-bundle-experience-1797463530283-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02a-bundle-experience-1797463530283-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/02a-bundle-experience-1797463530283-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/03-experience-1797463531116-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/03-experience-1797463531116-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/03-experience-1797463531116-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/03-experience-1797463531116-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/03-experience-1797463531116-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/04-dimensions-1797463531448-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/04-dimensions-1797463531448-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/04-dimensions-1797463531448-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/04-dimensions-1797463531448-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/04-dimensions-1797463531448-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/05-features-1797463531800-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Compact, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/05-features-1797463531800-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/05-features-1797463531800-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/05-features-1797463531800-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/f8a022c9-c36e-49ea-80eb-300f0dd419fc/05-features-1797463531800-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5a914801-7ce1-4f3a-811f-8083a640eed6",
+          "slug": "pack-of-48-comfortable",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Comfortable",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4120-08RDSSG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02b-bundle-white-one-1797463566639-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02b-bundle-white-one-1797463566639-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02b-bundle-white-one-1797463566639-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02b-bundle-white-one-1797463566639-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02b-bundle-white-one-1797463566639-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/01-one-sheet-white-1797463566147-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/01-one-sheet-white-1797463566147-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/01-one-sheet-white-1797463566147-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/01-one-sheet-white-1797463566147-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/01-one-sheet-white-1797463566147-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02a-bundle-experience-1797463566336-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02a-bundle-experience-1797463566336-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02a-bundle-experience-1797463566336-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02a-bundle-experience-1797463566336-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/02a-bundle-experience-1797463566336-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/03-experience-1797463566813-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 4",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/03-experience-1797463566813-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/03-experience-1797463566813-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/03-experience-1797463566813-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/03-experience-1797463566813-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/04-dimensions-1797463567140-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 5",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/04-dimensions-1797463567140-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/04-dimensions-1797463567140-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/04-dimensions-1797463567140-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/04-dimensions-1797463567140-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/05-features-1797463567494-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/05-features-1797463567494-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/05-features-1797463567494-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/05-features-1797463567494-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/5a914801-7ce1-4f3a-811f-8083a640eed6/05-features-1797463567494-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "57e70378-32b6-4564-91d2-bc47d552725e",
+          "slug": "pack-of-48-cozy",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Cozy",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Cozy (10mm)"
+            },
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4120-10RDSSG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02b-bundle-white-one-1797463661423-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02b-bundle-white-one-1797463661423-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02b-bundle-white-one-1797463661423-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02b-bundle-white-one-1797463661423-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02b-bundle-white-one-1797463661423-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/01-one-sheet-white-1797463660945-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/01-one-sheet-white-1797463660945-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/01-one-sheet-white-1797463660945-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/01-one-sheet-white-1797463660945-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/01-one-sheet-white-1797463660945-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02a-bundle-experience-1797463661129-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02a-bundle-experience-1797463661129-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02a-bundle-experience-1797463661129-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02a-bundle-experience-1797463661129-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/02a-bundle-experience-1797463661129-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/03-experience-1797463661961-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/03-experience-1797463661961-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/03-experience-1797463661961-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/03-experience-1797463661961-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/03-experience-1797463661961-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/04-dimensions-1797463662289-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/04-dimensions-1797463662289-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/04-dimensions-1797463662289-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/04-dimensions-1797463662289-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/04-dimensions-1797463662289-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/05-features-1797463662635-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/05-features-1797463662635-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/05-features-1797463662635-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/05-features-1797463662635-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/5d6442ff-cb4f-4ee9-b066-fda16e9060a4/57e70378-32b6-4564-91d2-bc47d552725e/05-features-1797463662635-2000w.webp"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46b4d5dc-eeb0-4c86-b2ea-8eec33228305",
+      "slug": "ruled-dotted-grey-a4-sheets-single-sided-essential",
+      "name": "Pack of Ruled (Dotted Grey) - A4 Sheets - Single Sided - Essential (80gsm)",
+      "currency": "INR",
+      "categoryId": "b6b60e8f-d989-4734-bba8-0d0e71056db7",
+      "previousSlugs": [],
+      "specs": [
+        {
+          "key": "paperWeight",
+          "label": "Paper Weight",
+          "type": "list",
+          "options": [
+            "80 gsm",
+            "100 gsm",
+            "120 gsm"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "80 gsm"
+        },
+        {
+          "key": "spacing",
+          "label": "Spacing",
+          "type": "list",
+          "options": [
+            "Mini (4mm)",
+            "Compact (5mm)",
+            "Compact (7mm)",
+            "Comfortable (8mm)",
+            "Cozy (10mm)"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "Comfortable (8mm)"
+        },
+        {
+          "key": "paperColor",
+          "label": "Paper Color",
+          "type": "list",
+          "options": [
+            "Ivory",
+            "White"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "White"
+        },
+        {
+          "key": "printColor",
+          "label": "Print Color",
+          "type": "list",
+          "options": [
+            "Grey",
+            "Colored"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Grey"
+        },
+        {
+          "key": "paperSize",
+          "label": "Paper Size",
+          "type": "list",
+          "options": [
+            "A3 (297mm x 420mm)",
+            "A4 (210mm x 297mm)",
+            "A5 (148mm x 210mm)"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "A4 (210mm x 297mm)"
+        },
+        {
+          "key": "packSize",
+          "label": "Pack Size",
+          "type": "list",
+          "options": [
+            "24 Sheets",
+            "48 Sheets",
+            "96 Sheets",
+            "144 Sheets"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "48 Sheets"
+        },
+        {
+          "key": "shippingSetSize",
+          "label": "Shipping Set Size",
+          "type": "list",
+          "options": [
+            "1 Pack",
+            "2 Pack",
+            "3 Pack"
+          ],
+          "required": false,
+          "locked": false,
+          "unique": false,
+          "value": "1 Pack"
+        },
+        {
+          "key": "print",
+          "label": "Print",
+          "type": "list",
+          "options": [
+            "Single Side",
+            "Double Side"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Single Side"
+        },
+        {
+          "key": "pattern",
+          "label": "Pattern",
+          "type": "list",
+          "options": [
+            "Solid",
+            "Dotted"
+          ],
+          "required": false,
+          "locked": true,
+          "unique": false,
+          "value": "Dotted"
+        },
+        {
+          "key": "productCodeSKU",
+          "label": "Product Code (SKU)",
+          "type": "text",
+          "required": true,
+          "locked": false,
+          "unique": true,
+          "value": ""
+        }
+      ],
+      "specOrder": [
+        "paperColor",
+        "paperSize",
+        "paperWeight",
+        "spacing",
+        "print",
+        "pattern",
+        "printColor",
+        "packSize",
+        "shippingSetSize",
+        "productCodeSKU"
+      ],
+      "variants": [
+        {
+          "id": "b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb",
+          "slug": "pack-of-48-compact",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Compact",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 7 mm high, giving a effortless writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Compact (7mm)"
+            },
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4080-07RDSDG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02b-bundle-white-one-1797479993499-2000w.webp",
+              "alt": "Pack of Ruled (Dotted Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02b-bundle-white-one-1797479993499-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02b-bundle-white-one-1797479993499-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02b-bundle-white-one-1797479993499-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02b-bundle-white-one-1797479993499-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/01-one-sheet-white-1797479992973-2000w.webp",
+              "alt": "Pack of Ruled (Dotted Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/01-one-sheet-white-1797479992973-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/01-one-sheet-white-1797479992973-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/01-one-sheet-white-1797479992973-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/01-one-sheet-white-1797479992973-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02a-bundle-experience-1797479993185-2000w.webp",
+              "alt": "Pack of Ruled (Dotted Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02a-bundle-experience-1797479993185-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02a-bundle-experience-1797479993185-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02a-bundle-experience-1797479993185-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/02a-bundle-experience-1797479993185-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/03-experience-1797479994100-2000w.webp",
+              "alt": "Pack of Ruled (Dotted Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/03-experience-1797479994100-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/03-experience-1797479994100-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/03-experience-1797479994100-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/03-experience-1797479994100-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/04-dimensions-1797479994432-2000w.webp",
+              "alt": "Pack of Ruled (Dotted Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/04-dimensions-1797479994432-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/04-dimensions-1797479994432-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/04-dimensions-1797479994432-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/04-dimensions-1797479994432-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/05-features-1797479994785-2000w.webp",
+              "alt": "Pack of Ruled (Dotted Grey) - A4 Sheets - Single Sided - Essential (80gsm), Pack of 48 - Compact, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/05-features-1797479994785-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/05-features-1797479994785-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/05-features-1797479994785-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b37da3ce-d8b1-48f5-a68f-d2b5713cb3eb/05-features-1797479994785-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "262e4359-93ff-47a5-a359-67ad4496b7f0",
+          "slug": "pack-of-48-comfortable",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Comfortable",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4080-08RDSDG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02b-bundle-white-one-1797463566639-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02b-bundle-white-one-1797463566639-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02b-bundle-white-one-1797463566639-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02b-bundle-white-one-1797463566639-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02b-bundle-white-one-1797463566639-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/01-one-sheet-white-1797463566147-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/01-one-sheet-white-1797463566147-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/01-one-sheet-white-1797463566147-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/01-one-sheet-white-1797463566147-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/01-one-sheet-white-1797463566147-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02a-bundle-experience-1797463566336-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02a-bundle-experience-1797463566336-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02a-bundle-experience-1797463566336-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02a-bundle-experience-1797463566336-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/02a-bundle-experience-1797463566336-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/03-experience-1797463566813-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 4",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/03-experience-1797463566813-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/03-experience-1797463566813-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/03-experience-1797463566813-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/03-experience-1797463566813-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/04-dimensions-1797463567140-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 5",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/04-dimensions-1797463567140-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/04-dimensions-1797463567140-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/04-dimensions-1797463567140-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/04-dimensions-1797463567140-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/05-features-1797463567494-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Comfortable, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/05-features-1797463567494-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/05-features-1797463567494-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/05-features-1797463567494-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/262e4359-93ff-47a5-a359-67ad4496b7f0/05-features-1797463567494-2000w.webp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b26c95ee-b966-4708-9a5b-910f57302ea3",
+          "slug": "pack-of-48-cozy",
+          "previousSlugs": [],
+          "name": "Pack of 48 - Cozy",
+          "subtitle": "Set of 1 Pack",
+          "mrp": 225,
+          "description": "Each row is precisely 8 mm high, giving a comfortable writing experience.",
+          "highlights": [],
+          "specOrder": [
+            "paperColor",
+            "paperSize",
+            "paperWeight",
+            "spacing",
+            "print",
+            "pattern",
+            "printColor",
+            "packSize",
+            "shippingSetSize",
+            "productCodeSKU"
+          ],
+          "specs": [
+            {
+              "key": "spacing",
+              "label": "Spacing",
+              "type": "list",
+              "options": [
+                "Mini (4mm)",
+                "Compact (5mm)",
+                "Compact (7mm)",
+                "Comfortable (8mm)",
+                "Cozy (10mm)"
+              ],
+              "value": "Cozy (10mm)"
+            },
+            {
+              "key": "productCodeSKU",
+              "label": "Product Code (SKU)",
+              "type": "text",
+              "value": "PWA4080-10RDSDG-0401"
+            }
+          ],
+          "images": [
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02b-bundle-white-one-1797463661423-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 3",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02b-bundle-white-one-1797463661423-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02b-bundle-white-one-1797463661423-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02b-bundle-white-one-1797463661423-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02b-bundle-white-one-1797463661423-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/01-one-sheet-white-1797463660945-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 1",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/01-one-sheet-white-1797463660945-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/01-one-sheet-white-1797463660945-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/01-one-sheet-white-1797463660945-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/01-one-sheet-white-1797463660945-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02a-bundle-experience-1797463661129-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 2",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02a-bundle-experience-1797463661129-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02a-bundle-experience-1797463661129-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02a-bundle-experience-1797463661129-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/02a-bundle-experience-1797463661129-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/03-experience-1797463661961-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 6",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/03-experience-1797463661961-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/03-experience-1797463661961-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/03-experience-1797463661961-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/03-experience-1797463661961-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/04-dimensions-1797463662289-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 7",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/04-dimensions-1797463662289-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/04-dimensions-1797463662289-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/04-dimensions-1797463662289-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/04-dimensions-1797463662289-2000w.webp"
+                }
+              ]
+            },
+            {
+              "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/05-features-1797463662635-2000w.webp",
+              "alt": "Pack of Ruled (Solid Grey) - A4 Sheets - Single Sided - Essential, Pack of 48 - Cozy, image 8",
+              "sources": [
+                {
+                  "width": 200,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/05-features-1797463662635-200w.webp"
+                },
+                {
+                  "width": 600,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/05-features-1797463662635-600w.webp"
+                },
+                {
+                  "width": 1400,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/05-features-1797463662635-1400w.webp"
+                },
+                {
+                  "width": 2000,
+                  "src": "/data/product-images/46b4d5dc-eeb0-4c86-b2ea-8eec33228305/b26c95ee-b966-4708-9a5b-910f57302ea3/05-features-1797463662635-2000w.webp"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
